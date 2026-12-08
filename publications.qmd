@@ -11,7 +11,7 @@ and rehabilitation engineering.
 <div class="publication-count">6 journal articles · 2 manuscripts under review · 3 conference papers</div>
 
 <div class="publication-actions">
-<a href="https://scholar.google.com/citations?hl=en&amp;user=TfTL0QIAAAAJ" target="_blank" rel="noopener">Google Scholar profile <span aria-hidden="true">↗</span></a>
+<a href="https://scholar.google.com/citations?hl=en&amp;user=Uma3IS0AAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener">Google Scholar profile <span aria-hidden="true">↗</span></a>
 </div>
 
 ## Journal articles

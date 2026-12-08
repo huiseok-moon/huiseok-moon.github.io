@@ -1,19 +1,22 @@
 ---
 title: "Curriculum vitae"
 page-layout: article
+cv-updated: "2026-12-04"
+resources:
+  - files/CV_Moon.pdf
 ---
 
-<div class="subtitle-note">Last updated September 2026</div>
+<div class="subtitle-note">Last updated <time>{{< meta cv-updated >}}</time></div>
 
 <div class="hero-buttons cv-actions">
-<a class="btn-accent" href="files/CV_Moon.pdf" download>Download PDF</a>
-<a class="btn-ghost" href="files/CV_Moon.pdf" target="_blank" rel="noopener">Open in new tab</a>
+<a class="btn-accent" href="files/CV_Moon.pdf?v={{< meta cv-updated >}}" download>Download PDF</a>
+<a class="btn-ghost" href="files/CV_Moon.pdf?v={{< meta cv-updated >}}" target="_blank" rel="noopener">Open in new tab</a>
 </div>
 
 <div class="cv-embed">
-<iframe src="files/CV_Moon.pdf#toolbar=0" title="Curriculum vitae of Huiseok Moon"
+<iframe src="files/CV_Moon.pdf?v={{< meta cv-updated >}}#toolbar=0" title="Curriculum vitae of Huiseok Moon"
         loading="lazy">
 <p>If the embedded PDF does not appear,
-<a href="files/CV_Moon.pdf">download it here</a>.</p>
+<a href="files/CV_Moon.pdf?v={{< meta cv-updated >}}">download it here</a>.</p>
 </iframe>
 </div>
